@@ -1,0 +1,6 @@
+Pregunta 4 
+¿Que relación encuentras entre el uso responsable de la información en internet, la participación ciudadana y la organización del trabajo técnico con herramientas Git?
+
+Respuesta: 
+La relación entre el uso responsable del internet y la participación ciudadana van entrelazadas ya que al usar el internet responsablemente evitamos la propagación de noticias falsas y manipulación de información personal que nos puede afectar si no somos conscientes aquien se la estamos compartiendo . 
+Para finalizar existe una herramienta la cual tiene gran relación tanto con el uso de internet y la ciudadanía y está es llamada “Git”. que es un sistema de control de versiones que guarda y permite cambiar el historial de un proyecto y aparte de eso nos permite trabajar y compartir nuestros portafolio de proyectos.
